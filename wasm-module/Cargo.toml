@@ -1,0 +1,19 @@
+[package]
+name = "agent_sandbox_module"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+# No external dependencies for a minimal example
+# If you need string manipulation or other utilities, add them here.
+# For WASI-specific features, you might add `wasmtime-wasi` or similar,
+# but for basic string processing, it's often not needed.
+
+[profile.release]
+opt-level = "s" # Optimize for size
+lto = true      # Link Time Optimization
+codegen-units = 1 # More aggressive optimization
+strip = true    # Strip debug info
