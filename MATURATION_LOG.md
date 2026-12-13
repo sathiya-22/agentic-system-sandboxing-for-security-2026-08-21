@@ -1,0 +1,1 @@
+- 2026-12-13: Added automated unit tests (`main_test.go`) covering path sanitization, HTTP endpoint status checking, and input payload validation for the Wasm sandbox service.
